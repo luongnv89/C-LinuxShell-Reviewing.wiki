@@ -2,14 +2,15 @@ For learning pcap library
 
 - Install libpcap on Ubuntu
 
-    `sudo apt-get install libpcap-dev`
+	`sudo apt-get install libpcap-dev`
 
 - Programming with pcap: [here](http://www.tcpdump.org/pcap.html)
 
 - pcap hello:
 
-    `#include <stdio.h>
-	#include <pcap.h>
+
+	`#include <stdio.h>
+	 #include <pcap.h>
 
 	int main(int argc, char *argv[])
 	{
