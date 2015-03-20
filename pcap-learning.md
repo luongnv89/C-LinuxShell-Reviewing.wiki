@@ -25,3 +25,6 @@ For learning pcap library
 		printf("Device: %s\n", dev);
 		return(0);
 	}`
+
+Then Compile: 
+`gcc hellopcap.c -o hellopcap -lpcap`
