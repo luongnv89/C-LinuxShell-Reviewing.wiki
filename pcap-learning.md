@@ -28,3 +28,8 @@ For learning pcap library
 
 Then Compile: 
 `gcc hellopcap.c -o hellopcap -lpcap`
+
+And run with admin:
+`sudo ./hellocap`
+
+
